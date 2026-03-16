@@ -10,7 +10,7 @@ def main():
 
     rewritten_text = rewrite_text(text, tone)
 
-    print("\n Rewritten text:\n")
+    print("\nRewritten text:\n")
     print(rewritten_text)
 
 if __name__ == "__main__":
