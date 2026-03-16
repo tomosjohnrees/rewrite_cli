@@ -1,0 +1,11 @@
+[project]
+name = "rewrite-cli"
+version = "0.1.0"
+description = "CLI tool that rewrites text in different styles using LangChain and Anthropic"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.12",
+    "langchain-anthropic>=1.3.5",
+    "python-dotenv>=1.2.2",
+]
