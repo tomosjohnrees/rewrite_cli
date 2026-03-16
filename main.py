@@ -1,6 +1,5 @@
 from cli import build_parser
-from prompts import REWRITE_PROMPT
-from agent import rewrite_text
+from rewritter import rewrite_text
 
 def main():
     args = build_parser().parse_args()
