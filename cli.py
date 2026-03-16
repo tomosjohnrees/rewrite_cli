@@ -1,6 +1,5 @@
 import argparse
 
-
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Rewrite text in a chosen tone."
